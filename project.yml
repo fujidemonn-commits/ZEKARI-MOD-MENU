@@ -1,0 +1,19 @@
+name: ZekariModMenu
+options:
+  bundleIdPrefix: com.zekari
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  ZekariModMenu:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zekari.modmenu
+        PRODUCT_NAME: ZekariModMenu
+        INFOPLIST_KEY_CFBundleDisplayName: ZEKARI MOD MENU
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
